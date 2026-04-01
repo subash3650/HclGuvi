@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+PyMuPDF
+python-docx
+pytesseract
+Pillow
+google-generativeai
+python-dotenv
